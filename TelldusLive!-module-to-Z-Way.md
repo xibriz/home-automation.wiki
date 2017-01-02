@@ -7,7 +7,7 @@ These steps needs to be done on the server that you run your Z-Way Service on:
 1. Copy the ImportTelldusLive module folder into the "modules" folder of the Z-Way Service
 (/opt/z-way-server/automation/modules/ on Raspberry)
 
-2. Install a Web-Server with Apache2, PHP, PEAR and the PEAR package HTTP_OAuth with its requirements
+2. Install a Web-Server with Apache2, PHP, PEAR and the PEAR package [HTTP_OAUTH](https://pear.php.net/package/HTTP_OAuth/download) with its requirements
 
 3. Copy the "telldus" folder with the index.php-file into the Web-Server directory
 (/var/www/html/ on Raspberry)
